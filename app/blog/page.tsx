@@ -5,10 +5,10 @@ import Newsletter from '@/components/blog/Newsletter';
 
 export const metadata: Metadata = {
   title: 'Blog - Insights & Innovation',
-  description: 'Stay updated with the latest insights on technology, digital transformation, and innovation from the TechFlow Solutions team.',
+  description: 'Stay updated with the latest insights on technology, digital transformation, and innovation from the Beesar team.',
   openGraph: {
-    title: 'TechFlow Solutions Blog - Insights & Innovation',
-    description: 'Stay updated with the latest insights on technology, digital transformation, and innovation from the TechFlow Solutions team.',
+    title: 'Beesar Blog - Insights & Innovation',
+    description: 'Stay updated with the latest insights on technology, digital transformation, and innovation from the Beesar team.',
   },
 };
 

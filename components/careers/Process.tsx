@@ -48,8 +48,8 @@ const Process = () => {
             Our Hiring Process
           </h2>
           <p className="max-w-3xl mx-auto text-lg text-gray-600">
-            We've designed a straightforward and transparent hiring process to help you succeed. 
-            Here's what you can expect when you apply.
+            We`ve designed a straightforward and transparent hiring process to help you succeed. 
+            Here`s what you can expect when you apply.
           </p>
         </div>
 
@@ -93,7 +93,7 @@ const Process = () => {
         >
           <h3 className="text-2xl font-bold mb-4">Ready to Get Started?</h3>
           <p className="text-blue-100 mb-6">
-            Join our team and help build the future of technology. We're excited to hear from you!
+            Join our team and help build the future of technology. We`re excited to hear from you!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">

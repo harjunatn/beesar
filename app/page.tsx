@@ -7,10 +7,10 @@ import Stats from '@/components/sections/Stats';
 
 export const metadata: Metadata = {
   title: 'Digital Innovation Solutions for Modern Businesses',
-  description: 'Transform your business with TechFlow Solutions. We provide cutting-edge digital transformation, software development, and technology consulting services.',
+  description: 'Transform your business with Beesar. We provide cutting-edge digital transformation, software development, and technology consulting services.',
   openGraph: {
-    title: 'Digital Innovation Solutions for Modern Businesses | TechFlow Solutions',
-    description: 'Transform your business with TechFlow Solutions. We provide cutting-edge digital transformation, software development, and technology consulting services.',
+    title: 'Digital Innovation Solutions for Modern Businesses | Beesar',
+    description: 'Transform your business with Beesar. We provide cutting-edge digital transformation, software development, and technology consulting services.',
   },
 };
 

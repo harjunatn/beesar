@@ -73,7 +73,7 @@ const Services = () => {
           </h2>
           <p className="max-w-3xl mx-auto text-lg text-gray-600">
             We offer comprehensive technology solutions to help your business thrive in the digital age. 
-            From development to deployment, we've got you covered.
+            From development to deployment, we`ve got you covered.
           </p>
         </div>
 

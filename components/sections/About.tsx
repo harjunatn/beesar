@@ -48,7 +48,7 @@ const About = () => {
             }`}
           >
             <div className="inline-flex items-center px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-sm font-medium mb-6">
-              About TechFlow Solutions
+              About Beesar
             </div>
             
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
@@ -56,7 +56,7 @@ const About = () => {
             </h2>
             
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-              Founded in 2020, TechFlow Solutions has been at the forefront of digital innovation, 
+              Founded in 2020, Beesar has been at the forefront of digital innovation, 
               helping businesses of all sizes leverage technology to achieve their goals. Our team of 
               experienced professionals combines technical expertise with business acumen to deliver 
               solutions that drive real results.

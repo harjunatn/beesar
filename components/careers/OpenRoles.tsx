@@ -85,7 +85,7 @@ const OpenRoles = () => {
         >
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Open Positions</h2>
           <p className="max-w-3xl mx-auto text-lg text-gray-600">
-            Join our team and help build the future of technology. We're always looking for talented individuals who share our passion for innovation.
+            Join our team and help build the future of technology. We`re always looking for talented individuals who share our passion for innovation.
           </p>
         </div>
 
@@ -147,7 +147,7 @@ const OpenRoles = () => {
             inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
-          <p className="text-gray-600 mb-4">Don't see a role that fits? We're always interested in hearing from talented individuals.</p>
+          <p className="text-gray-600 mb-4">Don`t see a role that fits? We`re always interested in hearing from talented individuals.</p>
           <Button variant="outline" size="lg">
             Send Us Your Resume
           </Button>

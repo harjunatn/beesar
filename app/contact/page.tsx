@@ -6,10 +6,10 @@ import Map from '@/components/contact/Map';
 
 export const metadata: Metadata = {
   title: 'Contact Us - Get in Touch',
-  description: 'Ready to transform your business? Contact TechFlow Solutions today. Get expert consultation and custom technology solutions for your needs.',
+  description: 'Ready to transform your business? Contact Beesar today. Get expert consultation and custom technology solutions for your needs.',
   openGraph: {
-    title: 'Contact TechFlow Solutions - Get in Touch',
-    description: 'Ready to transform your business? Contact TechFlow Solutions today. Get expert consultation and custom technology solutions for your needs.',
+    title: 'Contact Beesar - Get in Touch',
+    description: 'Ready to transform your business? Contact Beesar today. Get expert consultation and custom technology solutions for your needs.',
   },
 };
 

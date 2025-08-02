@@ -28,9 +28,9 @@ const Footer = () => {
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
               <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-sm">TF</span>
+                <span className="text-white font-bold text-sm">BS</span>
               </div>
-              <span className="font-bold text-xl">TechFlow</span>
+              <span className="font-bold text-xl">Beesar</span>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed">
               Leading digital innovation company providing cutting-edge technology solutions 
@@ -94,7 +94,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3 text-sm text-gray-400">
                 <Mail className="h-4 w-4 text-blue-600 flex-shrink-0" />
-                <span>hello@techflow.com</span>
+                <span>hello@beesar.id</span>
               </div>
             </div>
           </div>
@@ -102,7 +102,7 @@ const Footer = () => {
 
         <div className="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-400 text-sm">
-            © {currentYear} TechFlow Solutions. All rights reserved.
+            © {currentYear} Beesar. All rights reserved.
           </p>
           <p className="text-gray-400 text-sm mt-2 md:mt-0">
             Built with ❤️ using Next.js and Tailwind CSS

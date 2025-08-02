@@ -19,10 +19,10 @@ const Hero = () => {
             }`}
           >
             <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
-              About <span className="text-blue-600">TechFlow</span>
+              About <span className="text-blue-600">Beesar</span>
             </h1>
             <p className="max-w-3xl mx-auto text-lg md:text-xl text-gray-600 leading-relaxed">
-              We're a team of passionate innovators, dedicated to transforming businesses through 
+              We are a team of passionate innovators, dedicated to transforming businesses through 
               cutting-edge technology solutions. Our journey began with a simple mission: make 
               advanced technology accessible to every business.
             </p>

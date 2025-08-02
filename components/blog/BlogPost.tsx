@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Calendar, Clock, User, ArrowLeft, Share2, Twitter, Linkedin, Facebook } from 'lucide-react';
+import { Calendar, Clock, User, ArrowLeft, Twitter, Linkedin, Facebook } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
@@ -38,24 +38,21 @@ const BlogPost = ({ post }: BlogPostProps) => {
     });
   };
 
-  const shareUrl = typeof window !== 'undefined' ? window.location.href : '';
-  const shareText = `Check out this article: ${post.title}`;
-
   const shareLinks = [
     {
       name: 'Twitter',
       icon: Twitter,
-      url: `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(shareUrl)}`,
+      url: `https://x.com/`,
     },
     {
       name: 'LinkedIn',
       icon: Linkedin,
-      url: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl)}`,
+      url: `https://www.linkedin.com/`,
     },
     {
       name: 'Facebook',
       icon: Facebook,
-      url: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`,
+      url: `https://www.facebook.com/`,
     },
   ];
 
@@ -176,8 +173,8 @@ const BlogPost = ({ post }: BlogPostProps) => {
             <div>
               <h4 className="font-semibold text-gray-900 mb-2">{post.author}</h4>
               <p className="text-gray-600 mb-3">
-                Sarah is the CEO and founder of TechFlow Solutions, with over 15 years of experience 
-                in technology leadership and digital transformation. She's passionate about helping 
+                Sarah is the CEO and founder of Beesar, with over 15 years of experience 
+                in technology leadership and digital transformation. She is passionate about helping 
                 businesses leverage AI and emerging technologies.
               </p>
               <div className="flex space-x-3">
@@ -206,7 +203,7 @@ const BlogPost = ({ post }: BlogPostProps) => {
         >
           <h3 className="text-2xl font-bold mb-4">Ready to Transform Your Business?</h3>
           <p className="text-blue-100 mb-6">
-            Let's discuss how our technology solutions can help you achieve your goals.
+            Let`s discuss how our technology solutions can help you achieve your goals.
           </p>
           <Button asChild variant="secondary" size="lg">
             <Link href="/contact">Get Started Today</Link>

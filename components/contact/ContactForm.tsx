@@ -60,7 +60,7 @@ const ContactForm = () => {
           </div>
           <h3 className="text-2xl font-bold text-gray-900">Message Sent!</h3>
           <p className="text-gray-600">
-            Thank you for reaching out. We'll get back to you within 24 hours to discuss your project.
+            Thank you for reaching out. We`ll get back to you within 24 hours to discuss your project.
           </p>
         </div>
       </div>
@@ -70,9 +70,9 @@ const ContactForm = () => {
   return (
     <div className="bg-white p-8 lg:p-12">
       <div className="max-w-lg">
-        <h2 className="text-3xl font-bold text-gray-900 mb-2">Let's Start a Conversation</h2>
+        <h2 className="text-3xl font-bold text-gray-900 mb-2">Let`s Start a Conversation</h2>
         <p className="text-gray-600 mb-8">
-          Fill out the form below and we'll get back to you as soon as possible.
+          Fill out the form below and we`ll get back to you as soon as possible.
         </p>
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">

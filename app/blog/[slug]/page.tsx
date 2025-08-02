@@ -4,8 +4,7 @@ import BlogPost from '@/components/blog/BlogPost';
 
 // Mock function to get blog post by slug
 // In real app, this would fetch from Strapi
-async function getBlogPost(slug: string) {
-  const blogPosts = [
+const blogPosts = [
     {
       id: 1,
       title: 'The Future of AI in Business: Trends to Watch in 2024',
@@ -40,7 +39,15 @@ async function getBlogPost(slug: string) {
     // Add more mock posts as needed
   ];
 
+async function getBlogPost(slug: string) {
+
   return blogPosts.find(post => post.slug === slug);
+}
+
+export async function generateStaticParams() {
+  return blogPosts.map(post => ({
+    slug: post.slug,
+  }));
 }
 
 interface BlogPostPageProps {

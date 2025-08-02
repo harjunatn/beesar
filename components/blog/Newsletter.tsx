@@ -50,7 +50,7 @@ const Newsletter = () => {
                 Welcome to Our Community!
               </h2>
               <p className="text-blue-100 text-lg">
-                Thank you for subscribing. You'll receive our latest insights directly in your inbox.
+                Thank you for subscribing. You will receive our latest insights directly in your inbox.
               </p>
             </div>
           ) : (

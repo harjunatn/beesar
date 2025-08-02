@@ -46,7 +46,7 @@ const Hero = () => {
             }`}
           >
             We help modern businesses transform their operations with cutting-edge technology solutions. 
-            From digital transformation to AI implementation, we're your trusted partner in innovation.
+            From digital transformation to AI implementation, we`re your trusted partner in innovation.
           </p>
 
           {/* CTA Buttons */}

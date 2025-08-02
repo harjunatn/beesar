@@ -14,8 +14,8 @@ const Hero = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'hello@techflow.com',
-      href: 'mailto:hello@techflow.com',
+      value: 'hello@beesar.id',
+      href: 'mailto:hello@beesar.id',
     },
     {
       icon: Phone,

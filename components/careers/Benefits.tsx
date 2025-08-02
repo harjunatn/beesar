@@ -73,7 +73,7 @@ const Benefits = () => {
             Why Work With Us?
           </h2>
           <p className="max-w-3xl mx-auto text-lg text-gray-600">
-            We believe that great people deserve great benefits. Here's what we offer to help you thrive both personally and professionally.
+            We believe that great people deserve great benefits. Here is what we offer to help you thrive both personally and professionally.
           </p>
         </div>
 

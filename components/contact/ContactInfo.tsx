@@ -8,7 +8,7 @@ const ContactInfo = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'hello@techflow.com',
+      value: 'hello@beesar.id',
       description: 'Send us an email anytime',
     },
     {
@@ -37,7 +37,7 @@ const ContactInfo = () => {
         <div>
           <h3 className="text-2xl font-bold text-gray-900 mb-4">Contact Information</h3>
           <p className="text-gray-600">
-            Have questions? We're here to help. Reach out through any of these channels.
+            Have questions? We`re here to help. Reach out through any of these channels.
           </p>
         </div>
 

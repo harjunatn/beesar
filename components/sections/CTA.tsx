@@ -23,7 +23,7 @@ const CTA = () => {
             Ready to Transform Your Business?
           </h2>
           <p className="max-w-3xl mx-auto text-lg text-blue-100 mb-12">
-            Let's discuss how our technology solutions can help you achieve your business goals. 
+            Let`s discuss how our technology solutions can help you achieve your business goals. 
             Get in touch with our experts today for a free consultation.
           </p>
 
@@ -42,11 +42,11 @@ const CTA = () => {
             
             <div className="flex items-center space-x-6 text-blue-100">
               <a 
-                href="mailto:hello@techflow.com"
+                href="mailto:hello@beesar.id"
                 className="flex items-center space-x-2 hover:text-white transition-colors"
               >
                 <Mail className="h-4 w-4" />
-                <span>hello@techflow.com</span>
+                <span>hello@beesar.id</span>
               </a>
               <a 
                 href="tel:+15551234567"

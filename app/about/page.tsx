@@ -7,10 +7,10 @@ import Values from '@/components/about/Values';
 
 export const metadata: Metadata = {
   title: 'About Us - Our Story & Mission',
-  description: 'Learn about TechFlow Solutions - our mission, vision, values, and the expert team driving digital innovation for businesses worldwide.',
+  description: 'Learn about Beesar - our mission, vision, values, and the expert team driving digital innovation for businesses worldwide.',
   openGraph: {
-    title: 'About TechFlow Solutions - Our Story & Mission',
-    description: 'Learn about TechFlow Solutions - our mission, vision, values, and the expert team driving digital innovation for businesses worldwide.',
+    title: 'About Beesar - Our Story & Mission',
+    description: 'Learn about Beesar - our mission, vision, values, and the expert team driving digital innovation for businesses worldwide.',
   },
 };
 

@@ -7,10 +7,10 @@ import Process from '@/components/careers/Process';
 
 export const metadata: Metadata = {
   title: 'Careers - Join Our Team',
-  description: 'Join TechFlow Solutions and help shape the future of technology. Explore open positions, learn about our culture, and discover why we\'re a great place to work.',
+  description: 'Join Beesar and help shape the future of technology. Explore open positions, learn about our culture, and discover why we\'re a great place to work.',
   openGraph: {
-    title: 'Careers at TechFlow Solutions - Join Our Team',
-    description: 'Join TechFlow Solutions and help shape the future of technology. Explore open positions, learn about our culture, and discover why we\'re a great place to work.',
+    title: 'Careers at Beesar - Join Our Team',
+    description: 'Join Beesar and help shape the future of technology. Explore open positions, learn about our culture, and discover why we\'re a great place to work.',
   },
 };
 

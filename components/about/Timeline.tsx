@@ -1,7 +1,6 @@
 'use client';
 
 import { useInView } from 'react-intersection-observer';
-import { CheckCircle } from 'lucide-react';
 
 const Timeline = () => {
   const { ref, inView } = useInView({
@@ -13,7 +12,7 @@ const Timeline = () => {
     {
       year: '2020',
       title: 'Company Founded',
-      description: 'TechFlow Solutions was established with a vision to democratize advanced technology for businesses of all sizes.',
+      description: 'Beesar was established with a vision to democratize advanced technology for businesses of all sizes.',
     },
     {
       year: '2021',
@@ -49,7 +48,7 @@ const Timeline = () => {
             Our Journey
           </h2>
           <p className="text-lg text-gray-600">
-            From a startup vision to industry leadership - here's how we've grown
+            From a startup vision to industry leadership - here is how we have grown
           </p>
         </div>
 

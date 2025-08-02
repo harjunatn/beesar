@@ -42,9 +42,9 @@ const Navigation = () => {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2 group">
             <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center group-hover:bg-blue-700 transition-colors">
-              <span className="text-white font-bold text-sm">TF</span>
+              <span className="text-white font-bold text-sm">BS</span>
             </div>
-            <span className="font-bold text-xl text-gray-900">TechFlow</span>
+            <span className="font-bold text-xl text-gray-900">Beesar</span>
           </Link>
 
           {/* Desktop Navigation */}
